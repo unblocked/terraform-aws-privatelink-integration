@@ -1,4 +1,25 @@
-# Terraform AWS PrivateLink integration
+<p align="center">
+  <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=terraform_aws_privatelink_integration">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://getunblocked.com/public/unblocked-logo-wordmark-on-dark.svg">
+      <img src="https://getunblocked.com/public/unblocked-logo-wordmark.svg" alt="Unblocked" height="48">
+    </picture>
+    <h3 align="center">Terraform AWS PrivateLink integration</h3>
+  </a>
+</p>
+
+<p align="center">
+  Terraform modules for securely connecting Unblocked to customer AWS environments using PrivateLink and least-privilege IAM.
+</p>
+
+<p align="center">
+  <a href="https://docs.getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=terraform_aws_privatelink_integration"><strong>Docs</strong></a> ·
+  <a href="https://docs.getunblocked.com/api-reference?utm_source=github&utm_medium=readme&utm_campaign=terraform_aws_privatelink_integration"><strong>API</strong></a> ·
+  <a href="https://docs.getunblocked.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=terraform_aws_privatelink_integration"><strong>Changelog</strong></a> ·
+  <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=terraform_aws_privatelink_integration"><strong>Unblocked</strong></a>
+</p>
+
+---
 
 This module connects supported services in your VPC, such as Amazon Aurora, to Unblocked through an AWS PrivateLink endpoint service. Unblocked reaches only the targets you register, through an endpoint created by the IAM role you allow. There is no peering, no internet exposure and no route into your VPC.
 
